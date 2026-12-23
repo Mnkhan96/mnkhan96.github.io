@@ -7,7 +7,7 @@ Static multi-page chemistry research profile hosted with GitHub Pages. No build 
 - Profile and education: `about.html`
 - Research overview: `research.html`
 - Publication index: `publications.html`
-- Seven individual research stories: `publications/*.html`
+- Eight individual research stories: `publications/*.html`
 - Teaching, collaborations and service: `experience.html`
 - Chemical academic lineage: `genealogy.html`
 - Contact: `contact.html`
