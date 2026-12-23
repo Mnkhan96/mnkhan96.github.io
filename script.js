@@ -35,20 +35,20 @@ if(location.pathname==='/'||location.pathname.endsWith('/index.html')){const leg
     if(document.querySelector('link[data-mnk-guide-style]'))return;
     const style=document.createElement('link');
     style.rel='stylesheet';
-    style.href=new URL('research-navigator.css?v=20261018',root).href;
+    style.href=new URL('research-navigator.css?v=20261223',root).href;
     style.dataset.mnkGuideStyle='true';
     document.head.append(style);
     const loadWidget=()=>{
       if(document.querySelector('script[data-mnk-guide-widget]'))return;
       const widget=document.createElement('script');
-      widget.src=new URL('research-navigator.js?v=20261018b',root).href;
+      widget.src=new URL('research-navigator.js?v=20261223',root).href;
       widget.dataset.mnkGuideWidget='true';
       widget.defer=true;
       document.head.append(widget);
     };
     if(Array.isArray(window.MNK_SITE_INDEX)){loadWidget();return;}
     const index=document.createElement('script');
-    index.src=new URL('site-search.js',root).href;
+    index.src=new URL('site-search.js?v=20261223',root).href;
     index.onload=loadWidget;
     index.onerror=loadWidget;
     document.head.append(index);

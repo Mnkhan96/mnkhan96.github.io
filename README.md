@@ -64,3 +64,11 @@ Homepage-only styles are in `home.css`. The research perspective cards use `asse
 
 ## Thiophene chalcone figures
 `tc-overview`, `tc-series`, `tc-synthesis`, `tc-energies` (WebP) and `tc4-structure.svg` were drawn from author-supplied SMILES and the study's own data. They are redrawn for the site and are not copies of the journal figures. LUMO levels in `tc-energies` are the CV HOMO plus the optical gap.
+
+## Research Navigator, rewritten December 2026
+This replaces the October 2026 navigator notes above.
+- `research-navigator.js` holds the prepared answers (`KB`), the paper summaries (`series`) and the TC1–TC6 values. Update them when facts change, especially the PhD status, current project and publication count.
+- `site-search.js` holds the full-text search used by both the navigator and `search.html`.
+- `site-content.json` is the search index. **After editing any page, run `python3 tools/build-content.py`** and commit the result, or search will show old text.
+- It is still browser-only: no AI model, server, tracking or stored questions. If a topic is not on the site, it says so.
+- When these files change, raise the `?v=` numbers in `script.js` and in the pages that load `script.js`.
