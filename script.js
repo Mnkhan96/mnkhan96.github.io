@@ -48,7 +48,7 @@ if(location.pathname==='/'||location.pathname.endsWith('/index.html')){const leg
     };
     if(Array.isArray(window.MNK_SITE_INDEX)){loadWidget();return;}
     const index=document.createElement('script');
-    index.src=new URL('site-search.js?v=20261223b',root).href;
+    index.src=new URL('site-search.js?v=20261223c',root).href;
     index.onload=loadWidget;
     index.onerror=loadWidget;
     document.head.append(index);
